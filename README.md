@@ -39,7 +39,7 @@ This project demonstrates CRUD operations, image handling, admin panel managemen
 1. **Clone the repository**:
 
 ```bash
-git clone https://github.com/username/car_rental_project.git
+git clone https://github.com/Edorass/car_rental_project.git
 cd car_rental_project
 
 2. Create a virtual environment (recommended):
@@ -88,9 +88,9 @@ car_rental_project/
 📸 Screenshots
 
 
-![Home Page](screenshots/home.png)
-![About Page](screenshots/about.png)
-![Car Listing](screenshots/cars.png)
+![Home Page](https://raw.githubusercontent.com/Edorass/car_rental_project/main/screenshots/home.png)
+![About Page](https://raw.githubusercontent.com/Edorass/car_rental_project/main/screenshots/about.png)
+![Car Listing](https://raw.githubusercontent.com/Edorass/car_rental_project/main/screenshots/cars.png)
 
 ✅ License
 
