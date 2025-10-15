@@ -87,12 +87,19 @@ car_rental_project/
 
 📸 Screenshots
 
-
-![Home Page](https://raw.githubusercontent.com/Edorass/car_rental_project/main/screenshots/home.png)
-![About Page](https://raw.githubusercontent.com/Edorass/car_rental_project/main/screenshots/about.png)
-![Car Listing](https://raw.githubusercontent.com/Edorass/car_rental_project/main/screenshots/cars.png)
+![Home Page](screenshots/home.png)
+![About Page](screenshots/about.png)
+![Car Listing](screenshots/cars.png)
 
 ✅ License
 
 This project is for educational and portfolio purposes. You can modify and reuse the code.
+
+🧑‍💻 Author
+
+Dariush Ajorloo
+
+🔗 https://www.linkedin.com/in/dariush-ajorloo-a2b707213/
+
+💻 https://github.com/Edorass
 
